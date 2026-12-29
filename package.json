@@ -1,0 +1,9 @@
+{
+  "name": "cv-website",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "11.1.15",
+    "docx": "9.8.1"
+  }
+}

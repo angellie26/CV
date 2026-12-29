@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angellie Williady</title>
+<meta name="description" content="Angellie Williady, tourism and hospitality researcher and lecturer in Busan. Research, publications, conferences and awards.">
+<meta name="theme-color" content="#eff0f2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Noto+Sans+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site"><p class="wait">Loading…</p></div>
+<div id="editor" hidden></div>
+<dialog id="ask">
+  <form method="dialog">
+    <h2 id="ask-title">Password</h2>
+    <p id="ask-text"></p>
+    <label for="ask-password">Password</label>
+    <input id="ask-password" type="password" autocomplete="current-password" required>
+    <p id="ask-error" role="alert"></p>
+    <div class="row"><button type="submit" class="main">Continue</button><button type="button" id="ask-cancel">Cancel</button></div>
+  </form>
+</dialog>
+<div id="note" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

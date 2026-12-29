@@ -1,0 +1,674 @@
+{
+ "profile": {
+  "name": "Angellie Williady",
+  "tagline": "Tourism and hospitality researcher",
+  "affiliation": "Lecturer, Kyungsung University and Dong-eui University\nBusan, Republic of Korea",
+  "email": "angelliewilliady@ks.ac.kr",
+  "summary": "I study how online reviews, digital information and smart technologies shape the way people choose and experience hotels, restaurants and destinations. My work combines big data and text mining with survey research. I teach at Kyungsung University and Dong-eui University in Busan, Republic of Korea.",
+  "links": [
+   {
+    "label": "ORCID",
+    "url": "https://orcid.org/0000-0003-3312-3958"
+   }
+  ],
+  "bold": "Williady, A.; Williady,A.; Williady A",
+  "updated": ""
+ },
+ "private": {
+  "phone": "",
+  "address": "",
+  "visa": "",
+  "notes": ""
+ },
+ "sections": [
+  {
+   "id": "research",
+   "title": "Research",
+   "type": "cards",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "title": "Digital persuasion and online review analytics in service industries",
+     "text": "How online reviews and digital information cues influence consumer trust, attitude, perceived risk, and behavioral intentions\nTheoretical integration of persuasion models (e.g., ELM, S-O-R) with empirical data"
+    },
+    {
+     "title": "Data-driven marketing and review analytics",
+     "text": "Big data and text-mining approaches to analyze online reviews and customer feedback\nMarketing insights derived from sentiment, topic, and persuasion cue analysis"
+    },
+    {
+     "title": "Technology-enabled marketing and smart service experiences",
+     "text": "The impact of smart technologies, IoT, and AI on customer experience, personalization, and service marketing strategies"
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "title": "Experience",
+   "type": "timeline",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "when": "September 2025 – Current",
+     "title": "Lecturer",
+     "place": "Dong-eui University",
+     "text": "Classes handled: Foodservice Theory"
+    },
+    {
+     "when": "September 2024 – Current",
+     "title": "Lecturer",
+     "place": "Kyungsung University",
+     "text": "Classes handled: Business Communication, Global Manner, Service Operation Management, Digital Marketing"
+    },
+    {
+     "when": "March 2024 – August 2024",
+     "title": "Indonesia Open University",
+     "place": "South Korea based",
+     "text": "Classes handled: Statistic economics, Micro Economy, Accounting"
+    },
+    {
+     "when": "April 2019 – October 2019",
+     "title": "Inbound Intern",
+     "place": "SingExpress Pte Ltd",
+     "text": "Handling inbound tourist groups from various countries in Europe. Involved in planning, communication, preparation, and execution until sending off the guest to the airport for departure. Communicating through email and face-to-face with clients, vendors and guests."
+    }
+   ]
+  },
+  {
+   "id": "education",
+   "title": "Education",
+   "type": "timeline",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "when": "March 2024 – Current",
+     "title": "Ph.D. Student (expected graduation: August 2026)",
+     "place": "Department of Global Business, Kyungsung University, Busan, Republic of Korea",
+     "text": ""
+    },
+    {
+     "when": "March 2022 – February 2024",
+     "title": "Master of Science",
+     "place": "Global Business, Kyungsung University, Busan, Republic of Korea",
+     "text": ""
+    },
+    {
+     "when": "September 2019 – September 2020",
+     "title": "Bachelor of Science, First class division (Hons)",
+     "place": "International Tourism and Hospitality Management, University of Sunderland, United Kingdom",
+     "text": "Class conducted in Singapore"
+    },
+    {
+     "when": "May 2018 – July 2019",
+     "title": "Higher Diploma",
+     "place": "Tourism, Hospitality and Event Management, Management Development Institute of Singapore, Singapore",
+     "text": ""
+    },
+    {
+     "when": "September 2017 – April 2018",
+     "title": "Foundation Diploma",
+     "place": "Travel, Tourism and Hospitality Management, Management Development Institute of Singapore, Singapore",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "publications",
+   "title": "Publications",
+   "type": "papers",
+   "show": true,
+   "count": "Journal articles",
+   "items": [
+    {
+     "authors": "Halder, T., Limbachia, A. D., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Understanding International Students' Adoption Intention toward Korean-Made Healthcare Sensor Technologies for Their Parents and Elderly Relatives Using the UTAUT Model",
+     "journal": "Asia Business & Service Innovation",
+     "details": "1(2)",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Simon, S., Aliyah, U., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Perceived benefits and risk of Korean digital health devices: Exploring adoption in Indonesia's growing healthcare market",
+     "journal": "Asia Business & Service Innovation",
+     "details": "1(2)",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Tan, N. M., Williady, A., Riswanto, A.L., & Riyadi.",
+     "year": "2025",
+     "title": "How Visual Design Shapes Booking Intention on Online Travel Agent Websites",
+     "journal": "Asia Business & Service Innovation",
+     "details": "1(1)",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Akhtar, A., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Big Data Exploration of India's Heritage Tourism: Understanding Visitor Experiences",
+     "journal": "Asia Business & Service Innovation",
+     "details": "1(1)",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Cho, J., Williady, A., & Handani, N.D.",
+     "year": "2025",
+     "title": "Understanding Regional Consumer Perceptions of Korean Michelin-Starred Restaurants: A Big Data Approach",
+     "journal": "Asia Business & Service Innovation",
+     "details": "1(1)",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Aisha, N., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Reputation and Guest Experience in Bali's Spa Hotels: A Big Data Perspective",
+     "journal": "Tourism and Hospitality",
+     "details": "6(4)",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.3390/tourhosp6040180"
+    },
+    {
+     "authors": "Williady, A., Kim, S., & Kim, H. S.",
+     "year": "2025",
+     "title": "A comparison study on Indonesia and South Korea market in purchasing intention of online travel agent",
+     "journal": "International Journal of Tourism Research",
+     "details": "27(4), e70096",
+     "tag": "SSCI",
+     "link": "https://doi.org/10.1002/jtr.70096"
+    },
+    {
+     "authors": "Kim, S., Riswanto, A. L., Williady, A., Ekaputra, R. A., & Kim, H. S.",
+     "year": "2025",
+     "title": "A geospatial and big data exploration of tourism destinations: A case study of Busan, Republic of Korea",
+     "journal": "Electronic Markets",
+     "details": "35(1), 1–17",
+     "tag": "SSCI",
+     "link": "https://doi.org/10.1007/s12525-024-00759-2"
+    },
+    {
+     "authors": "Aliyah, U., Williady, A., & Kim, H. S.",
+     "year": "2025",
+     "title": "An evaluation of green hotels in Singapore, Sentosa Island: A big data study through online review",
+     "journal": "Tourism and Hospitality",
+     "details": "6(1), 24",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.3390/tourhosp6010024"
+    },
+    {
+     "authors": "Williady, A., Kim, W. G., Haldorai, K., & Kim, H. S.",
+     "year": "2025",
+     "title": "Towards a greener bite: unraveling consumer intentions to embrace sustainable online food delivery services",
+     "journal": "Journal of Foodservice Business Research",
+     "details": "28(1), 1-28",
+     "tag": "Scopus",
+     "link": ""
+    },
+    {
+     "authors": "Riswanto, A. L., Kim, S., Williady, A., Ha, Y., & Kim, H. S.",
+     "year": "2025",
+     "title": "How Visual Design in Dairy Packaging Affects Consumer Attention and Decision-Making",
+     "journal": "Dairy",
+     "details": "6(1), 4",
+     "tag": "ESCI",
+     "link": "https://doi.org/10.3390/dairy6010004"
+    },
+    {
+     "authors": "Williady, A., Handani, N. D., Wang, J., & Kim, H. S.",
+     "year": "2024",
+     "title": "Tracing the roots: Understanding the factors that drive motivation and loyalty of scholars toward joining international academic conferences",
+     "journal": "Frontiers in Education",
+     "details": "9(1), 1501638",
+     "tag": "ESCI",
+     "link": "https://doi.org/10.3389/feduc.2024.1501638"
+    },
+    {
+     "authors": "Kim S, Williady A, Wang J, & Kim H-S.",
+     "year": "2024",
+     "title": "A Mixed-Method Approach to Grounded Theory Regarding the MICE Industry at Busan Exhibition & Convention Center",
+     "journal": "Tourism and Hospitality",
+     "details": "5(4), 1012-1027",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.3390/tourhosp5040057"
+    },
+    {
+     "authors": "Zhong Y, Williady A, Handani ND, & Kim H-S.",
+     "year": "2024",
+     "title": "Big Data Insights into Coastal Tourism: Analyzing Customer Satisfaction at Egyptian Red Sea Dive Resorts",
+     "journal": "Tourism and Hospitality",
+     "details": "5(4), 996-1011",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.3390/tourhosp5040056"
+    },
+    {
+     "authors": "Williady, A.; Handani, N.D.; Kim, H.-S.",
+     "year": "2024",
+     "title": "Investigating Efficiency and Innovation: An Exploratory and Predictive Analysis of Smart Airport Systems",
+     "journal": "Digital",
+     "details": "4(1), 599-612",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.3390/digital4010035"
+    },
+    {
+     "authors": "Williady, A., & Kim, H. S.",
+     "year": "2023",
+     "title": "Case study of a Templestay and temple visit in Korea using customer generated content to evaluate customer satisfaction",
+     "journal": "Environment and Social Psychology",
+     "details": "9(2)",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.54517/esp.v9i2.2301"
+    },
+    {
+     "authors": "Williady, A., Kim, S., & Kim, H. S.",
+     "year": "2023",
+     "title": "Utilizing Text Mining to Identify Trends and Patterns within the Context of Smart Hotels and Hotel Internet of Things (IoT)",
+     "journal": "The Journal of Industrial Innovation",
+     "details": "39(4), 215-221",
+     "tag": "KCI",
+     "link": ""
+    },
+    {
+     "authors": "Kim, H., Kim, S., Williady, A., Riswanto, A.L., Kim, H.S.",
+     "year": "2023",
+     "title": "A Study on Customer Satisfaction and Experience of Korean Restaurants Operating in Islamic Countries through Online Review Analysis",
+     "journal": "The Journal of Industrial Innovation",
+     "details": "39(3), 208-215",
+     "tag": "KCI",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Wardhani, H. N., & Kim, H. S.",
+     "year": "2022",
+     "title": "A study on customer satisfaction in Bali's luxury resort utilizing big data through online review",
+     "journal": "Administrative Sciences",
+     "details": "12(4), 137",
+     "tag": "Scopus",
+     "link": "https://doi.org/10.3390/admsci12040137"
+    },
+    {
+     "authors": "Handani, N. D., Williady, A., & Kim, H. S.",
+     "year": "2022",
+     "title": "An analysis of customer textual reviews and satisfaction at luxury hotels in Singapore's Marina Bay area (SG-Clean-Certified Hotels)",
+     "journal": "Sustainability",
+     "details": "14(15), 9382",
+     "tag": "SSCI",
+     "link": "https://doi.org/10.3390/su14159382"
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "title": "Books",
+   "type": "papers",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "authors": "Kim, H.-S., Kim, S.-E., Riswanto, A. L., Williady, A., & Ban, H.-J.",
+     "year": "2024",
+     "title": "Global Service Management: Principles and Practices",
+     "journal": "Baeksan Publishing Co., Ltd.",
+     "details": "",
+     "tag": "",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "id": "conferences",
+   "title": "Conferences",
+   "type": "papers",
+   "show": true,
+   "count": "Conference papers",
+   "items": [
+    {
+     "authors": "Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "How K-Food Social Media Trendiness and WOM Shape Korea's Gastronomic Brand Equity and Tourist Intentions",
+     "journal": "",
+     "details": "December 2025, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Halder, T., Aliyah, U., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Understanding International Students' Adoption Intention toward Korean-Made Healthcare Sensor Technologies for Their Parents and Elderly Relatives Using the UTAUT Model",
+     "journal": "",
+     "details": "December 2025, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Cho, J., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Persuasion in the Digital Age: A Meta-Analytic Review of Online Reviews via the ELM and S-O-R Models",
+     "journal": "",
+     "details": "November 2025, China",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Akhtar, S., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Study on tourist online behavior in India's heritage tourism through big data",
+     "journal": "",
+     "details": "November 2025, China",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Cho, J., Williady,A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "K-Food in Global Gastronomy: A Big Data Analysis of Online Reviews from Michelin-Starred Korean Restaurants Abroad",
+     "journal": "",
+     "details": "November 2025, China",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Aisha, N., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Big Data Insight into Singapore's Hotel based Michelin-Starred Hotel Restaurants: Trends and Consumer Preferences",
+     "journal": "",
+     "details": "April 2025, Nepal",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Aisha, A., Williady, A., & Kim, H.-S.",
+     "year": "2025",
+     "title": "Reputation and Guest Experience in Bali's Spa Hotels: A Big Data Perspective",
+     "journal": "",
+     "details": "April 2025, Nepal",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Riswanto, A.L., Kim, S., Williady, A., Wang, J., & Kim, H.-S.",
+     "year": "2024",
+     "title": "Analyzing Determinant Attributes of Customer Satisfaction of OTA APPs (Online Travel Agency Applications) through User-Generated Digital Review Analytics",
+     "journal": "Culinary Society of Korea",
+     "details": "May 2024, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Zhong, Y., Williady, A. & Handani, N.D.",
+     "year": "2024",
+     "title": "Exploring current trends in coastal tourism: An investigation of dive resorts in Egyptian Red Sea",
+     "journal": "Culinary Society of Korea",
+     "details": "May 2024, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Aliyah, U. & Williady, A.",
+     "year": "2024",
+     "title": "An evaluation of green hotels in Singapore, Sentosa Island. \"A big data study through online review\"",
+     "journal": "Culinary Society of Korea",
+     "details": "May 2024, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Kim, S., & Ho, D. H.",
+     "year": "2024",
+     "title": "Analyzing the effects of Geographic Information and Facility Offerings on Pricing and Consumer Satisfaction in Nha Trang's Premium Hotel-Resort Sector",
+     "journal": "2024년 경성대학교 산업개발련구소 춘계국제학술대회",
+     "details": "May 2024, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Kim, S., Ho, D. H., & Kim, H.-S.",
+     "year": "2023",
+     "title": "Customer insights in the clouds: A study of duty-free online review analysis for satisfaction assessment",
+     "journal": "7th International Conference on Contemporary Studies on Management",
+     "details": "November 2023, Germany",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Kim, S., Williady, A., Wang, J., & Kim, H.-S.",
+     "year": "2023",
+     "title": "Designing World Expo 2030, Busan. Satisfaction evaluation of BEXCO through Big Data analysis",
+     "journal": "The 3rd GLOSITH Global Congress of Special Interest Tourism & Hospitality",
+     "details": "November 2023, Macau",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Kim, S., & Kim, H.-S.",
+     "year": "2023",
+     "title": "Text mining the future: Extracting trends and patterns in Smart Hotel and Hotel IoT Data",
+     "journal": "2023 Industrial Development Institute Kyungsung University Autumn International Conference",
+     "details": "October 2023, South Korea",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Kim, E., & Kim, H. -S.",
+     "year": "2023",
+     "title": "Utilizing customer generated content to evaluate visitors satisfaction of unique experience in Korea : A case study of temple visit and Templestay",
+     "journal": "4th Interdisciplinary conference on contemporary socio-cultural and political development",
+     "details": "May 2023, India",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., & Ban, H. J.",
+     "year": "2023",
+     "title": "An Approach of the Big Data Analysis on Customer Satisfaction in Bali's Luxury Hotels and Resorts Through Wellness Attributes",
+     "journal": "3rd International Conference on Business Law and Local Wisdom in Tourism (ICBLT 2022) (pp. 3-9). Atlantis Press",
+     "details": "January 2023, Indonesia",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A. & Herwinda, N. W.",
+     "year": "2022",
+     "title": "A study on customer satisfaction in Bali's luxury resort utilizing big data through online review",
+     "journal": "경성대학교 산업계발연수소 2022년 하계 학술대회",
+     "details": "July 2022, South Korea",
+     "tag": "",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "id": "awards",
+   "title": "Awards",
+   "type": "timeline",
+   "show": true,
+   "count": "Awards",
+   "items": [
+    {
+     "when": "December 2025",
+     "title": "Chairman's Award (이사장)",
+     "place": "Korea Hansik Promotion Institute (한식진흥원)",
+     "text": ""
+    },
+    {
+     "when": "December 2025",
+     "title": "Excellence Award",
+     "place": "2nd GMRC International Academic Conference 2025",
+     "text": "Held in Kyungsung University, Busan, South Korea"
+    },
+    {
+     "when": "December 2025",
+     "title": "IEEE Best Paper Award",
+     "place": "2nd GMRC International Academic Conference 2025",
+     "text": "Held in Kyungsung University, Busan, South Korea"
+    },
+    {
+     "when": "July 2024",
+     "title": "Silver Award in Humanities and Social Arts Section",
+     "place": "Asian Student' Capstone Design Contest 2024",
+     "text": "Held in Sojo University, Kumamoto, Japan"
+    },
+    {
+     "when": "May 2024",
+     "title": "Ministerial Award (대상)",
+     "place": "Culinary Society of Korea Conference",
+     "text": "Held in Yeongnam University, Daegu, Republic of South Korea\nTitle: Analyzing Determinant Attributes of Customer Satisfaction of OTA APPs through User-Generated Digital Review Analytics"
+    },
+    {
+     "when": "May 2024",
+     "title": "Excellence Thesis",
+     "place": "Kyungsung University",
+     "text": "Master's Thesis title: Understanding consumer behavior towards smart hotels: an integration of technology acceptance letter and theory of planned behavior"
+    },
+    {
+     "when": "September 2023",
+     "title": "Grand Prize (최우수상)",
+     "place": "2023년 경성대학교 사업개발연구소 추계 국제학술대회",
+     "text": "Title: Extracting patterns and trends from data collection from smart hotels and hotel IOT through text mining"
+    },
+    {
+     "when": "August 2022",
+     "title": "Best Presenter Award",
+     "place": "3rd International conference of business law and local wisdom in tourism",
+     "text": "Title: An approach of big data analysis on customer satisfaction in Bali's Luxury hotels and resort through wellness attributes"
+    },
+    {
+     "when": "July 2022",
+     "title": "Grand Prize (최우수상)",
+     "place": "경성대학교 산업개발연구소 학계학술대회",
+     "text": "Title: A study on customer satisfaction in Bali's luxury resort utilizing big data through online review"
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "title": "Projects",
+   "type": "timeline",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "when": "September 2025 – Current",
+     "title": "Research Assistant",
+     "place": "RISE사업단 산학공동 기술개발과제",
+     "text": "산학공동 기술개발과제 - 특화 노인주택용 빌트인 생체 감지 레이다센서 고도화 및 모바일 건강관리 모니터링 서비스 개발"
+    },
+    {
+     "when": "September 2025 – Current",
+     "title": "Research Assistant",
+     "place": "RISE사업단 산학공동 기술개발과제",
+     "text": "산학공동 기술개발과제 - AI 기반 외국인 유학생 문화·생활 적응 챗봇 플랫폼 기술 개발"
+    },
+    {
+     "when": "September 2025 – Current",
+     "title": "Research Assistant",
+     "place": "RISE글로벌사업부",
+     "text": "Lab maker (연구 동아리) - Global Business Research Team"
+    },
+    {
+     "when": "March 2023 – December 2025",
+     "title": "KIAT World Class Plus Project",
+     "place": "Korea Institute for Advancement of Technology",
+     "text": "Development of smart care system for safety and accident response of the vulnerable"
+    },
+    {
+     "when": "March 2022 – February 2023",
+     "title": "Research Assistant",
+     "place": "NRF (National Research Foundation of Korea)",
+     "text": "A study on the effectiveness of online review framing and consumption value using UTAUT: Chinese, Mongolian, and USA restaurant consumer"
+    }
+   ]
+  },
+  {
+   "id": "certification",
+   "title": "Certification",
+   "type": "timeline",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "when": "25 August 2025",
+     "title": "Coffee Barista Level 2 Certification",
+     "place": "Korea Coffee Barista Association",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": "languages",
+   "title": "Languages",
+   "type": "cards",
+   "show": true,
+   "count": "",
+   "items": [
+    {
+     "title": "Bahasa Indonesia",
+     "text": "First language"
+    },
+    {
+     "title": "English",
+     "text": "Fluent (IELTS overall band score 7.5)"
+    },
+    {
+     "title": "Korean",
+     "text": "Daily conversation"
+    },
+    {
+     "title": "Chinese (Mandarin)",
+     "text": "Listening"
+    }
+   ]
+  },
+  {
+   "id": "ongoing",
+   "title": "Ongoing papers",
+   "type": "papers",
+   "show": false,
+   "count": "",
+   "items": [
+    {
+     "authors": "Williady, A., Kim, S., Wang, J., & Kim, H.-S.",
+     "year": "",
+     "title": "Marketing Implications of Smart Hotels: Exploring Age as a Moderating Factor in Consumer Adoption Through Combined Technology Acceptance Model and Theory of Planned Behavior",
+     "journal": "",
+     "details": "Looking for journal to submit to",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Aisha, N., & Kim, H.-S.",
+     "year": "",
+     "title": "Big Data Insights into Singapore's Hotel-based Michelin-Starred Restaurants: Trends and Consumer Preferences",
+     "journal": "",
+     "details": "Submitted into Quality Assurance in Hospitality & Tourism (Emerald, Scopus)",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., Cho, J. Y., & Kim, H.-S.",
+     "year": "",
+     "title": "Persuasion in Tourism and Hospitality: A Meta-Analytic Review of Online Reviews through the ELM and S-O-R Models",
+     "journal": "",
+     "details": "Looking for journal to submit to",
+     "tag": "",
+     "link": ""
+    },
+    {
+     "authors": "Williady, A., & Kim, H.-S.",
+     "year": "",
+     "title": "How K-Food Social Media Trendiness and WOM Shape Korea's Gastronomic Brand Equity and Tourist Intentions",
+     "journal": "",
+     "details": "Looking for journal to submit to",
+     "tag": "",
+     "link": ""
+    }
+   ]
+  }
+ ]
+}
